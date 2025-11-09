@@ -1,0 +1,45 @@
+2025-04-15 17:20:38,640 - INFO - 开始爬取2024年第四季度数据...
+2025-04-15 17:20:38,640 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:20:38,642 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:20:42,648 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:20:42,648 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:20:45,654 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:20:45,654 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:20:48,660 - ERROR - 程序运行出错: 未爬取到任何基金数据！
+Traceback (most recent call last):
+  File "D:/Python_language/python_study/code/Get_Data.py", line 321, in <module>
+    quarterly='第四季度'
+  File "D:/Python_language/python_study/code/Get_Data.py", line 284, in Get_Data
+    raise ValueError("未爬取到任何基金数据！")
+ValueError: 未爬取到任何基金数据！
+2025-04-15 17:20:48,661 - INFO - 程序执行结束
+2025-04-15 17:21:35,067 - INFO - 开始爬取2024年第四季度数据...
+2025-04-15 17:21:35,067 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:21:35,067 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:21:38,071 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:21:38,071 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:21:43,077 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:21:43,077 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:21:47,080 - ERROR - 程序运行出错: 未爬取到任何基金数据！
+Traceback (most recent call last):
+  File "D:/Python_language/python_study/code/Get_Data.py", line 321, in <module>
+    quarterly='第四季度'
+  File "D:/Python_language/python_study/code/Get_Data.py", line 284, in Get_Data
+    raise ValueError("未爬取到任何基金数据！")
+ValueError: 未爬取到任何基金数据！
+2025-04-15 17:21:47,080 - INFO - 程序执行结束
+2025-04-15 17:43:20,116 - INFO - 开始爬取2024年第四季度数据...
+2025-04-15 17:43:20,116 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:43:20,116 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:43:25,119 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:43:25,119 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:43:29,125 - INFO - 正在爬取第1页数据：https://fundapi.eastmoney.com/fundtradenew.aspx?ft=gp&sc=1n&st=desc&pi=1&pn=100&fl=0&isab=1
+2025-04-15 17:43:29,125 - ERROR - 第1页爬取失败: name 'get_ua' is not defined
+2025-04-15 17:43:33,131 - ERROR - 程序运行出错: 未爬取到任何基金数据！
+Traceback (most recent call last):
+  File "D:/Python_language/python_study/code/Test.py", line 321, in <module>
+    quarterly='第四季度'
+  File "D:/Python_language/python_study/code/Test.py", line 284, in Get_Data
+    raise ValueError("未爬取到任何基金数据！")
+ValueError: 未爬取到任何基金数据！
+2025-04-15 17:43:33,131 - INFO - 程序执行结束
